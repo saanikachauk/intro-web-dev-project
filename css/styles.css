@@ -1,0 +1,383 @@
+body {
+    background-color: #faf4e4;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    color: #e15353;
+    text-align: center;
+    font-size: 3.75em;
+    /* line-height: 1.7em; */
+}
+
+h2 {
+    font-family: 'Georgia', Times New Roman, Times, serif;
+    font-size: 1.5em;
+    /* line-height: 1.7em; */
+    font-weight: 400;
+}
+
+h3 {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1.25em;
+    /* line-height: 1.7em; */
+    font-weight: 400;
+    color:#096085;
+}
+
+
+/* external css: flickity.css */
+
+* { box-sizing: border-box; }
+
+.carousel {
+  background: #faf4e4;
+}
+
+.carousel-cell {
+  width: 66%;
+  height: 400px;
+  margin-right: 10px;
+  background: #8C8;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+
+.carousel-cell img {
+    height: 400px;
+    width: 100%;
+}
+
+footer {
+    clear: both;
+    margin: 0;
+    padding: 0.5em;
+    background-color: #096085;
+    color:#ffffff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 0.813em;
+    text-align:center;
+    width: 100%;
+}
+
+#foot {
+    clear: both;
+    margin: 0;
+    padding: 0.5em;
+    background-color: #096085;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:#ffffff;
+    height: 210px;
+    width: 100%;
+}
+
+#address {
+    float:right;
+    margin-right: 200px;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1.25em;
+    font-weight:100;
+}
+
+#contact {
+    float:right;
+    margin-right: 100px;
+    text-align: center;
+    font-size: 1.25em;
+    font-weight:100;
+}
+
+#mail {
+    color:white;
+}
+
+hr {
+    float:center;
+}
+
+#logo_bot {
+    padding: 1em;
+}
+
+html {overflow-y: scroll; }
+
+#banner {
+    height: 400px;
+    width:100%;
+}
+
+#our_story {
+    float: right;
+    width: 60%;
+}
+
+/* #our_story h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    color: #e15353;
+    text-align: center;
+    padding-right: 2em;
+} */
+
+#story {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:black;
+    text-align: center;
+    clear:both;
+    float:right;
+    /* width: 60%; */
+    padding-right: 10em;
+}
+
+#menu {
+    float: left;
+    margin: 7em;
+}
+
+#contact_link {
+    float: right;
+    margin: 7em;
+}
+
+#nav_wrapper.brand_logo {
+    font-family: 'Georgia', Times New Roman, Times, serif;
+}
+
+#map {
+    float: right;
+    padding: 1em;
+    padding-right: 5em;
+    font-size: 0.875em;
+    text-align: center;
+    padding-bottom: 3em;
+    font-weight:bold;
+}
+
+#map h3 {
+    font-weight: bold;
+    font-size: 3em;
+}
+
+#map iframe {
+    margin: auto;
+    align-self: center;
+    display: block;
+}
+
+#hours {
+    float: left;
+    width: 40%;
+    padding: 1em;
+    padding-left: 5em;
+    font-size: 0.875em;
+    text-align: center;
+    font-weight:bold;
+}
+
+#hours h3 {
+    font-weight: bold;
+    font-size: 3em;
+}
+
+a.selected {
+    text-decoration: underline;
+    color: #84cae7;
+}
+
+table {
+    border:3px solid;
+    border-spacing: 10px;
+    border-color: black;
+    margin:auto;
+    table-layout: auto;
+    border-collapse:collapse;
+    background-color: #84cae7;
+    font-size: 1.4em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight:100;
+    width: 400px;
+    height: 400px;
+}
+
+tr, td {
+    border:3px solid;
+    padding: 2px;
+    text-align: center;
+    color: black;
+}
+
+#video {
+    float: right;
+    padding-right: 5em;
+}
+
+#upper_mid h1 {
+    padding-top: 50px;
+    align-items: center;
+    padding-bottom: 1px;
+}
+
+#top_content h1 {
+    padding-right: 2em;
+}
+
+#articles {
+    float: left;
+    padding-left: 5em;
+    padding-top: 1.5em;
+    font-size: 20px;
+    text-decoration: underline;
+    padding-bottom: 2em;
+}
+
+/* #articles a:visited {
+    color:darkgray;
+} */
+
+#cap1 {
+    float: left;
+    text-align: left;
+}
+
+#cap2 {
+    float: right;
+    text-align:right;
+}
+
+form {
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2em;
+    margin-bottom: 2em;
+    border: solid 1px #096085;
+    padding: 10px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: lighter;
+}
+
+form legend {
+    font-weight: bold;
+    text-align: center;
+    color:#666666;
+    margin-bottom: 5px;
+    font-size: 2em;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+form label {
+    font-weight: bold;
+    text-align: center;
+    color:#096085;
+    font-size: 1em;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.ui-tabs .ui-tabs-nav /*Citation: https://stackoverflow.com/questions/15313615/jquery-ui-tabs-background-color */
+{
+background: #84cae7;
+}
+
+.ui-tabs .ui-tabs-panel
+{
+background: #f19090;
+}
+
+ul li.selected {
+    background: #e15353;
+    color:#FFFFFF;
+}
+
+#tabs {
+    background-color: #faf4e4
+}
+
+#tabs a { /* Citation: https://jsfiddle.net/taditdash/LrMsA/ */
+    display: block;
+    float: left;
+    margin-right: 17px;
+    padding: 5px 8px;
+    text-decoration: none;
+    font: 20px 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    color: #e15353
+}
+
+.brand-logo {
+    font-size:40px;
+    font-weight:bolder;
+    margin-left:10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.box {
+    display:flex;
+    flex-wrap:wrap;
+    padding:5em;
+    margin:auto;
+}
+
+.box h4 {
+    color:#666666;
+    font-size:1.7em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight:lighter;
+}
+
+.box h3 {
+    font-size:3em
+}
+
+a:visited {
+    color:#666666;}
+a:hover {
+    color:#e15353;}
+a:active {
+    color:#e15353;}
+
+.topnav {
+    background-color: #f19090;
+    overflow: hidden;
+    width: 100%;
+    }
+    
+/* Style the links inside the navigation bar */
+.topnav a { /*Citation: https://www.w3schools.com/howto/howto_css_navbar_border.asp */
+float: right;
+display: block;
+color: #f2f2f2;
+text-align: center;
+padding-right: 2.5em;
+padding-top: 16px;
+margin-top:1.5em;
+text-decoration: none;
+font-size: 25px;
+border-bottom: 3px solid transparent;
+}
+
+.topnav a:hover {
+    color:#666666;
+}
+
+.topnav a.active {
+    color:#096085;
+}
+
+.topnav h1 {
+    color:#faf4e4;
+    font-size: 50px;
+    font-weight:bolder;
+    float:left;
+    padding-left: 1em;
+}
+
+#foot a {
+    color: white;
+}
+
+ul {
+    line-height: 3em;
+}
+
